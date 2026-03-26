@@ -39,52 +39,46 @@ Java后端开发工程师----------------通讯安全部门
 
 
 
+<html>
+<body>
+<!--StartFragment-->
+控制点名称 | 控制点编码 | 控制点环节 | 控制点类型 | 状态 | 更新人 | 更新时间 | 操作
+-- | -- | -- | -- | -- | -- | -- | --
+  | EAMAP批量维护APPID或者应用服务22 | EAMAP_BATCH_APPID | 注册 | EAMAP | 生效 | 30056232 | 2026-01-31 17:36:37 | 修改
+  | 1 | 2 | 变更准入 | APIG | 失效 | 30049204 | 2025-12-24 13:56:52 | 修改
+  | ControlPoint_MAG_CONFIG | ControlPoint_MAG_CONFIG | 上线准入 | DGS | 生效 | 30056232 | 2025-11-06 15:06:37 | 修改
+  | API网关通道控制点 | ControlPoint_APIGW_CONFIG | 变更准入 | APIG | 生效 | 30056232 | 2025-10-24 17:17:13 | 修改
 
+<!--EndFragment-->
+</body>
+</html>
+<!--StartFragment-->
+规则名称 | 规则编码 | 规则执行方式 | 条件模型 | 更新人 | 更新时间 | 操作
+-- | -- | -- | -- | -- | -- | --
+  | CHANGE_APIG_BOUND_CONFIG_SECURITY_v1 | CHANGE_APIG_BOUND_CONFIG_SECURITY_v1 | LiveRule |   | 30056232 | 2026-02-24 10:00:12 | 修改删除
+  | CHANGE_NFW_ACL_BOUND_CONFIG_SECURITY | CHANGE_NFW_ACL_BOUND_CONFIG_SECURITY | LiveRule |   | 30056232 | 2025-12-05 15:27:09 | 修改删除
+  | 变更_MAG_边界配置安全管控_V2 | CHANGE_MAG_BOUND_CONFIG_SECURITY_V2 | LiveRule |   | 30056232 | 2025-11-15 18:06:20 | 修改删除
 
+<!--EndFragment-->
+</body>
+</html>
 
+<!--EndFragment-->
+</body>
+</html>
 
+<html>
+<body>
+<!--StartFragment-->
+ 
+--
 
+  | 1 | ALB_CONFIG_ALB_CONFIG | ControlPoint_ALB_CONFIG | 启用- | 拦截- | 30056232- | 2026-03-19 16:21:23- | 修改删除
+  | 2 | ALB配置外边界资质校验 | ControlPoint_BesmTest001ALB修改配置资质校验WCM控制点 | 停用启用启用- | 拦截拦截拦截- | 300483233006630630056232- | 2024-12-20 08:54:112025-03-26 11:10:422025-09-25 19:56:41- | 修改删除修改删除修改删除
 
-
-
-
-
-
-
-
-
-对接场景
-【单对象校验】变更应用外边界属性  
-【批量校验】批量维护应用  
-【批量校验】批量维护应用模块  
-
-【存量校验】应用三切面隔离  
-【存量校验】私建边界通道  
-【通讯矩阵制品】设计须满足三切面隔离  
-【通讯矩阵制品】设计和实际上线须一致  
-
-构建扫描通讯矩阵制品
-三切面隔离设计
-申请负载均衡  
-绑定域名  
-路由配置  
-修改API  
-导入API  
-注册API  
-批量注册  
-注册API  
-修改API
-开通云桥
-发布集成任务
-开通接入任务
-发布策略
-创建OBS桶策略
-启用跨域任务
-【存量校验】启用零信任策略  
-【存量校验】零信任安全网关对接  
-【存量校验】HTTPS通道加密
-【存量校验】应用三切面隔离【存量校验】启用零信任策略【存量校验】零信任安全网关对接
-
+<br class="Apple-interchange-newline"><!--EndFragment-->
+</body>
+</html>
 
 
 
@@ -107,4 +101,6 @@ KCP | 对接平台 |  
 
 
 
+
 3.	专业技能
+
