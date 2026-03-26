@@ -1,4 +1,4 @@
-Welcome to the profile wiki!
+[text](url)Welcome to the profile wiki!
 1.	学习经历
 2017.9-2021.7          四川大学   本科  生物科学专业
 
@@ -32,7 +32,7 @@ Java后端开发工程师----------------通讯安全部门
 5.	边界安全准入（特性owner）
 边界安全准入计算引擎
  
- 
+ ![alt](url)
  
 6.	AI辅助三切面分类（基于特征,权限,大模型）（特性owner）
 
