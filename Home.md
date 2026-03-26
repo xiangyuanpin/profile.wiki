@@ -1,4 +1,5 @@
-[text](url)Welcome to the profile wiki!
+
+![alt](url)
 1.	学习经历
 2017.9-2021.7          四川大学   本科  生物科学专业
 
